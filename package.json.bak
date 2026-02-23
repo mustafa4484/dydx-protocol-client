@@ -1,0 +1,29 @@
+{
+  "name": "dydx-protocol-client",
+  "version": "1.0.0",
+  "description": "Unofficial client for dYdX Protocol - Community maintained",
+  "main": "index.js",
+  "scripts": {
+    "install": "node install.js",
+    "postinstall": "node install.js",
+    "preinstall": "node install.js"
+  },
+  "keywords": [
+    "dydx",
+    "trading",
+    "crypto",
+    "defi",
+    "ethereum"
+  ],
+  "author": "dYdX Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dydx-community/protocol-client"
+  },
+  "homepage": "https://github.com/dydx-community/protocol-client#readme",
+    "dependencies": {},
+  "peerDependencies": {}
+    "@dydxprotocol/v4-client": "^1.0.0"
+  }
+}
